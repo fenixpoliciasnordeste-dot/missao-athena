@@ -97,6 +97,15 @@ h2 em,h1 em{font-style:normal;color:var(--gold)}
 .plus b{color:var(--gold)}
 .plus ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px;columns:2;column-gap:28px}
 
+/* apostilas */
+.apost{margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;background:linear-gradient(135deg,#2E2C25,#3a3427);border:1px solid var(--gold);border-radius:18px;padding:26px}
+.apost .ic{width:64px;height:64px;border-radius:14px;background:var(--gold);color:#1E1E1A;display:flex;align-items:center;justify-content:center}
+.apost h3{font-size:20px;margin:0 0 6px}
+.apost p{color:var(--muted);font-size:15px;margin:0}
+.apost .mats{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.apost .mats span{font-size:12.5px;font-weight:600;color:var(--gold);border:1px solid var(--hair);border-radius:999px;padding:5px 11px}
+.apost .for{margin-top:10px;font-size:13px;color:var(--faint)}
+@media (max-width:600px){.apost{grid-template-columns:1fr;padding:22px}}
 /* concursos */
 .cons{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
 .con{border:1px solid var(--hair);border-radius:14px;padding:20px;text-align:center}
@@ -268,12 +277,21 @@ footer a{color:var(--muted)}
       <div class="it star"><span class="n">05</span><h3>Análise de cada simulado</h3><p>Onde você errou, por que errou e o que estudar em seguida. Seu cronograma muda a partir do seu resultado.</p></div>
       <div class="it star"><span class="n">06</span><h3>Estratégia de prova e de etapas</h3><p>Como resolver a prova, TAF, documentação e prova de títulos: os erros que elas cometeram, pra você não cometer.</p></div>
     </div>
+    <div class="apost">
+      <div class="ic"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7M9 11h5"/></svg></div>
+      <div>
+        <h3>Apostilas da Athena, toda semana</h3>
+        <p>PDFs próprios, feitos pelas experts, com teoria direta, lei seca, jurisprudência e questões, junto com o cronograma da semana.</p>
+        <div class="mats"><span>Língua Portuguesa</span><span>Direito Constitucional</span><span>Direito Administrativo</span><span>Direito Penal</span><span>Processo Penal</span><span>Criminologia</span><span>Jurisprudência</span></div>
+        <p class="for">Servem pra PCMG, Soldado PMMG, CFO PMMG e Polícia Penal MG.</p>
+      </div>
+    </div>
     <div class="plus">
       <b>E mais, junto com a Turma Athena:</b>
       <ul>
         <li>Encontros ao vivo em grupo com a Stella e a Dâmaris, gravados</li>
         <li>Grupo das alunas no WhatsApp</li>
-        <li>Material próprio: resumo, lei seca, jurisprudência e questões</li>
+        <li>Cronograma semanal em PDF</li>
         <li>Simulados</li>
         <li>Plano atualizado quando o edital sair</li>
         <li>Acesso até a sua prova</li>
