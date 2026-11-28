@@ -4,7 +4,7 @@
    3) Repassa os UTMs da página para os links marcados com data-utm (formulário, WhatsApp etc.)
    4) Clique em botão com data-lead dispara o evento Lead no Pixel e generate_lead no GA. */
 (function () {
-  var PIXEL_ID = '';
+  var PIXEL_ID = '2993648480990597';
   var GA_ID = '';
 
   if (PIXEL_ID) {
