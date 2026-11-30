@@ -3,398 +3,77 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mentoria Individual Athena</title>
-<meta name="description" content="Plano de estudo montado e acompanhado 1 a 1 até a prova, com Stella e Dâmaris, escrivãs da PCMG. PCMG, PMMG, CFO e Polícia Penal.">
-<meta property="og:title" content="Mentoria Individual Athena">
-<meta property="og:description" content="Seu plano até a prova, montado e acompanhado 1 a 1 por quem já passou.">
+<title>Mentorias Missão Athena · PCMG, PMMG e CFO</title>
+<meta name="description" content="Mentorias da Missão Athena para PCMG, PMMG Soldado e CFO PMMG, com Stella e Dâmaris, escrivãs da PCMG. Escolha o seu concurso e veja os planos.">
+<meta property="og:title" content="Mentorias Missão Athena · PCMG, PMMG e CFO">
+<meta property="og:description" content="Mentorias da Missão Athena para PCMG, PMMG Soldado e CFO PMMG, com Stella e Dâmaris, escrivãs da PCMG. Escolha o seu concurso e veja os planos.">
 <meta property="og:image" content="https://missaoathena.com.br/assets/og.jpg">
 <meta name="theme-color" content="#1E1E1A">
 <link rel="icon" href="../assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script src="../assets/track.js"></script>
-<style>
-:root{
-  --bg:#1E1E1A; --bg2:#26251F; --bg3:#2E2C25; --gold:#D9B565; --gold-d:#C49A45; --ink:#F5F1E8;
-  --muted:rgba(245,241,232,.72); --faint:rgba(245,241,232,.5); --hair:rgba(217,181,101,.25);
-  --serif:'Cinzel',Georgia,serif; --sans:'Montserrat',-apple-system,system-ui,Helvetica,Arial,sans-serif;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-html,body{margin:0}
-body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;font-size:16px}
-img{max-width:100%;display:block}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-section{padding:72px 0}
-.alt{background:var(--bg2)}
-.eyebrow{font-family:var(--serif);color:var(--gold);letter-spacing:.28em;font-size:12.5px;margin:0 0 12px}
-h1,h2,h3{margin:0;line-height:1.15;text-wrap:balance}
-h2{font-size:clamp(26px,4.2vw,38px);font-weight:800;letter-spacing:-.01em;max-width:24ch}
-h2 em,h1 em{font-style:normal;color:var(--gold)}
-.lead{color:var(--muted);font-size:17px;max-width:60ch;margin:16px 0 0}
-.center{text-align:center}.center h2,.center .lead{margin-left:auto;margin-right:auto}
-
-/* topo */
-.top{position:sticky;top:0;z-index:10;background:rgba(30,30,26,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--hair)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--gold);font-family:var(--serif);font-weight:700;letter-spacing:.16em;font-size:15px}
-.brand img{height:34px;width:auto}
-.top .cta{padding:10px 16px;font-size:13px;min-height:auto}
-
-/* botão */
-.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:16px 28px;border-radius:12px;
-  background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#1E1E1A;font-weight:800;font-size:16px;text-decoration:none;
-  box-shadow:0 12px 32px -12px rgba(217,181,101,.6);transition:transform .15s ease,box-shadow .15s ease}
-.cta:hover{transform:translateY(-2px);box-shadow:0 16px 36px -12px rgba(217,181,101,.75)}
-.note{color:var(--faint);font-size:13px;margin-top:12px}
-
-/* hero */
-.hero{padding:56px 0 64px;background:radial-gradient(ellipse at 80% 0%,#3a3427 0%,var(--bg) 60%)}
-.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
-.hero h1{font-size:clamp(32px,5.4vw,54px);font-weight:800;letter-spacing:-.02em}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
-.tags span{border:1px solid var(--hair);color:var(--gold);border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:600}
-.photos{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.photos figure{margin:0;position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--hair);aspect-ratio:4/5}
-.photos figure:nth-child(2){transform:translateY(34px)}
-.photos img{width:100%;height:100%;object-fit:cover}
-.photos figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;background:linear-gradient(transparent,rgba(20,20,17,.92));font-size:12.5px;color:var(--muted)}
-.photos figcaption b{display:block;color:var(--ink);font-size:15px}
-
-/* prova */
-.proof{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:26px 0;background:var(--bg2)}
-.proof .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
-.proof b{display:block;font-family:var(--serif);color:var(--gold);font-size:30px;line-height:1.1}
-.proof span{color:var(--muted);font-size:13px}
-
-/* dores */
-.pains{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}
-.pain{display:flex;gap:12px;background:var(--bg3);border-radius:14px;padding:18px}
-.pain i{flex:0 0 28px;height:28px;border-radius:8px;border:2px solid var(--gold);color:var(--gold);font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:15px}
-.turn{margin-top:28px;font-size:18px;font-weight:600;max-width:60ch}
-.turn em{font-style:normal;color:var(--gold)}
-
-/* experts */
-.experts{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
-.ex{background:var(--bg3);border:1px solid var(--hair);border-radius:18px;overflow:hidden}
-.ex img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;min-height:300px}
-.ex .b{padding:22px}
-.ex h3{font-family:var(--serif);color:var(--gold);font-size:22px;letter-spacing:.06em}
-.ex .role{color:var(--muted);font-size:13.5px;margin:4px 0 14px}
-.ex ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:7px;font-size:14px}
-.ex li::before{content:"✓";color:var(--gold);font-weight:800;margin-right:8px}
-.ex p{font-size:14px;color:var(--muted);margin:14px 0 0}
-
-/* entregas */
-.items{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
-.it{background:var(--bg3);border-radius:16px;padding:22px;border:1px solid transparent}
-.it.star{border-color:var(--gold)}
-.it .n{font-family:var(--serif);color:var(--gold);font-size:13px;letter-spacing:.2em}
-.it h3{font-size:17px;margin:8px 0 8px}
-.it p{color:var(--muted);font-size:14.5px;margin:0}
-.plus{margin-top:22px;background:transparent;border:1px dashed var(--hair);border-radius:16px;padding:20px 22px}
-.plus b{color:var(--gold)}
-.plus ul{margin:10px 0 0;padding-left:18px;color:var(--muted);font-size:14.5px;columns:2;column-gap:28px}
-
-/* apostilas */
-.apost{margin-top:32px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;background:linear-gradient(135deg,#2E2C25,#3a3427);border:1px solid var(--gold);border-radius:18px;padding:26px}
-.apost .ic{width:64px;height:64px;border-radius:14px;background:var(--gold);color:#1E1E1A;display:flex;align-items:center;justify-content:center}
-.apost h3{font-size:20px;margin:0 0 6px}
-.apost p{color:var(--muted);font-size:15px;margin:0}
-.apost .mats{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
-.apost .mats span{font-size:12.5px;font-weight:600;color:var(--gold);border:1px solid var(--hair);border-radius:999px;padding:5px 11px}
-.apost .for{margin-top:10px;font-size:13px;color:var(--faint)}
-@media (max-width:600px){.apost{grid-template-columns:1fr;padding:22px}}
-/* concursos */
-.cons{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:32px}
-.con{border:1px solid var(--hair);border-radius:14px;padding:20px;text-align:center}
-.con b{display:block;font-family:var(--serif);color:var(--gold);font-size:20px}
-.con span{color:var(--muted);font-size:13.5px}
-
-/* método */
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-.st{counter-increment:s;background:var(--bg3);border-radius:16px;padding:22px;position:relative}
-.st::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);color:var(--gold);font-size:28px;display:block;margin-bottom:6px}
-.st h3{font-size:16.5px;margin-bottom:6px}
-.st p{color:var(--muted);font-size:14.5px;margin:0}
-blockquote{margin:30px 0 0;padding:18px 22px;border-left:3px solid var(--gold);background:var(--bg3);border-radius:0 12px 12px 0;font-size:17px;max-width:60ch}
-blockquote cite{display:block;color:var(--faint);font-style:normal;font-size:13px;margin-top:6px}
-
-
-/* como funciona */
-.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
-.fl{border-top:3px solid var(--gold);background:var(--bg3);border-radius:0 0 14px 14px;padding:18px}
-.fl small{color:var(--gold);font-weight:700;font-size:12px;letter-spacing:.12em}
-.fl h3{font-size:16px;margin:6px 0}
-.fl p{color:var(--muted);font-size:14px;margin:0}
-
-/* pra quem */
-.fit{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
-.fit div{background:var(--bg3);border-radius:16px;padding:22px}
-.fit h3{font-size:17px;margin-bottom:10px}
-.fit ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;font-size:14.5px;color:var(--muted)}
-.fit .yes li::before{content:"✓";color:var(--gold);font-weight:800;margin-right:8px}
-.fit .no li::before{content:"✕";color:#B9876B;font-weight:800;margin-right:8px}
-
-/* faq */
-.faq{max-width:780px;margin:30px auto 0}
-details{border-bottom:1px solid var(--hair);padding:18px 0}
-summary{cursor:pointer;font-weight:700;font-size:16px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--gold);font-size:22px;line-height:1}
-details[open] summary::after{content:"–"}
-details p{color:var(--muted);margin:10px 0 0;font-size:15px}
-
-/* final */
-.final{background:radial-gradient(ellipse at 50% 120%,#3a3427 0%,var(--bg) 65%);text-align:center}
-.final img.em{width:70px;margin:0 auto 18px}
-.vagas{display:inline-block;margin-top:18px;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:7px 14px;font-size:13px;font-weight:700}
-footer{border-top:1px solid var(--hair);padding:26px 0;color:var(--faint);font-size:12.5px;text-align:center}
-footer a{color:var(--muted)}
-
-/* barra fixa no celular */
-.mbar{display:none}
-@media (max-width:860px){
-  section{padding:56px 0}
-  .hero .grid{grid-template-columns:1fr;gap:34px}
-  .photos figure:nth-child(2){transform:translateY(22px)}
-  .proof .wrap{grid-template-columns:repeat(2,1fr);row-gap:20px}
-  .pains,.experts,.items,.steps,.fit{grid-template-columns:1fr}
-  .cons,.flow{grid-template-columns:1fr 1fr}
-  .ex img{min-height:0}
-  .plus ul{columns:1}
-  .top .cta{display:none}
-  .mbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:20;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(30,30,26,.95);border-top:1px solid var(--hair)}
-  .mbar .cta{width:100%;min-height:52px;font-size:15px}
-  footer{padding-bottom:96px}
-}
-@media (max-width:480px){
-  .cons,.flow{grid-template-columns:1fr}
-  .ex img{aspect-ratio:4/3;height:auto}
-  .cta{width:100%}
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
+<link rel="stylesheet" href="../assets/athena.css?v=20261130">
+<script src="../assets/track.js?v=20261130"></script>
 </head>
-<body>
-
+<body data-produto="Catálogo de mentorias">
+<div class="aviso">Preço aberto, sem formulário: escolha o plano e comece hoje</div>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="../"><img src="../assets/emblema.png" alt="">MISSÃO ATHENA</a>
-    <a class="cta" href="https://form.respondi.app/ZX4F8FmA" target="_blank" rel="noopener" data-utm data-lead="mentoria-topo">Tenho interesse</a>
+    <a class="cta" href="#concursos" >Escolher concurso</a>
   </div>
 </header>
 
-<!-- HERO -->
 <section class="hero">
   <div class="wrap grid">
     <div>
-      <p class="eyebrow">MENTORIA INDIVIDUAL ATHENA</p>
-      <h1>Seu plano até a aprovação, <em>montado e acompanhado 1 a 1</em> por quem já passou.</h1>
-      <p class="lead">Stella e Dâmaris são escrivãs da Polícia Civil de Minas e, somando as duas, têm 8 aprovações em concursos policiais. Agora elas montam o seu cronograma, corrigem a sua rota e te acompanham no WhatsApp até o dia da prova.</p>
-      <div class="tags"><span>PCMG</span><span>PMMG · Soldado</span><span>CFO · PMMG</span><span>Polícia Penal MG</span></div>
-      <a class="cta" href="https://form.respondi.app/ZX4F8FmA" target="_blank" rel="noopener" data-utm data-lead="mentoria-hero">Tenho interesse na mentoria →</a>
-      <p class="note">Vagas limitadas: cada mentora acompanha poucos alunos por vez.</p>
+      <p class="eyebrow">MENTORIAS MISSÃO ATHENA</p>
+      <h1>Escolha o seu concurso e <em>comece com quem já passou</em>.</h1>
+      <p class="lead">Stella e Dâmaris são escrivãs da Polícia Civil de Minas e, somando as duas, têm 8 aprovações em concursos policiais. Cada mentoria tem a semana de estudo pronta, o material de todas as matérias e encontros com elas.</p>
+      <div class="tags"><span>PCMG</span><span>PMMG · Soldado</span><span>CFO · PMMG</span></div>
+      <a class="cta" href="#concursos">Ver os concursos →</a>
+      <p class="note">Planos a partir de R$ 152 por mês · 7 dias de garantia</p>
     </div>
     <div class="photos">
       <figure><img src="../assets/stella-pol.jpg" alt="Stella, escrivã da PCMG" fetchpriority="high"><figcaption><b>Stella</b>Escrivã da PCMG</figcaption></figure>
-      <figure><img src="../assets/damaris-1.jpg" alt="Dâmaris, escrivã da PCMG"><figcaption><b>Dâmaris</b>Escrivã da PCMG</figcaption></figure>
+      <figure><img src="../assets/damaris-1.jpg" alt="Dâmaris, escrivã da PCMG"><figcaption><b>Dâmaris</b>Escrivã da PCMG · CFO PMMG 2026</figcaption></figure>
     </div>
   </div>
 </section>
 
-<div class="proof">
-  <div class="wrap">
-    <div><b>8</b><span>aprovações em concursos policiais</span></div>
-    <div><b>2</b><span>escrivãs da PCMG na ativa</span></div>
-    <div><b>1 a 1</b><span>plano e encontros individuais</span></div>
-    <div><b>Até a prova</b><span>acompanhamento no WhatsApp</span></div>
-  </div>
-</div>
-
-<!-- DOR -->
-<section>
-  <div class="wrap">
-    <p class="eyebrow">TALVEZ VOCÊ ESTEJA AQUI</p>
-    <h2>Estudar muito não é o problema. <em>Estudar sem rumo</em> é.</h2>
-    <div class="pains">
-      <div class="pain"><i>✕</i><div>Você compra curso, PDF, videoaula… e não sabe se está no caminho certo.</div></div>
-      <div class="pain"><i>✕</i><div>Trabalha, cuida da casa, e o tempo que sobra parece pouco demais pra dar conta do edital.</div></div>
-      <div class="pain"><i>✕</i><div>Começa animado na segunda e na quinta já atrasou o cronograma de novo.</div></div>
-      <div class="pain"><i>✕</i><div>Estuda sozinho, sem ninguém que já passou pra dizer o que importa e o que é perda de tempo.</div></div>
-    </div>
-    <p class="turn">A diferença entre quem passa e quem fica “quase” quase nunca é inteligência. É ter <em>um plano feito pro seu tempo</em> e alguém olhando pra ele toda semana.</p>
-  </div>
-</section>
-
-<!-- EXPERTS -->
-<section class="alt">
-  <div class="wrap">
-    <p class="eyebrow">QUEM VAI TE ACOMPANHAR</p>
-    <h2>Duas policiais que já sentaram <em>na cadeira em que você vai sentar</em>.</h2>
-    <div class="experts">
-      <article class="ex">
-                <div class="b">
-          <h3>STELLA</h3>
-          <p class="role">Escrivã da Polícia Civil de Minas Gerais</p>
-          <ul>
-            <li>Escrivã e Investigadora PCMG</li>
-            <li>Aprovada para Delegada da PCMG</li>
-            <li>Aprovada na prova da PMMG</li>
-            <li>5 concursos policiais</li>
-          </ul>
-          <p>Passou estudando duas horas por dia, com um método simples: tema inteiro, estudo ativo no próprio material e nada de “estudar só o que mais cai”.</p>
-        </div>
-      </article>
-      <article class="ex">
-                <div class="b">
-          <h3>DÂMARIS</h3>
-          <p class="role">Escrivã da Polícia Civil de Minas Gerais</p>
-          <ul>
-            <li>Escrivã PCMG, de primeira</li>
-            <li>CFO PMMG 2026, dentro das vagas</li>
-            <li>Soldado PMMG</li>
-            <li>3ª colocada na Acadepol</li>
-          </ul>
-          <p>Passou estudando e trabalhando. Já reprovou no TAF, já caiu posições por documento, e sabe exatamente onde os candidatos tropeçam.</p>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ENTREGAS -->
-<section>
-  <div class="wrap">
-    <p class="eyebrow">O QUE VOCÊ RECEBE</p>
-    <h2>Tudo pensado pra você <em>não estudar sozinho</em> nem mais um dia.</h2>
-    <div class="apost">
-      <div class="ic"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7M9 11h5"/></svg></div>
-      <div>
-        <h3>Apostilas do edital 100% completo</h3>
-        <p>Todas as matérias do edital em PDFs próprios, com teoria direta, lei seca, jurisprudência e questões, junto com o cronograma da semana.</p>
-        <div class="mats"><span>Língua Portuguesa</span><span>Raciocínio Lógico</span><span>Informática</span><span>Direito Constitucional</span><span>Direito Administrativo</span><span>Direito Penal</span><span>Processo Penal</span><span>Legislação Extravagante</span><span>Direitos Humanos</span><span>Medicina Legal</span><span>Criminologia</span><span>Lei Orgânica da PCMG</span></div>
-        <p class="for">Servem pra PCMG, Soldado PMMG, CFO PMMG e Polícia Penal MG.</p>
-      </div>
-    </div>
-    <div class="items">
-      <div class="it star"><span class="n">01</span><h3>Encontro diagnóstico</h3><p>Por videochamada, no início: a gente entende seu concurso, seu tempo e seu nível e monta o plano junto com você.</p></div>
-      <div class="it star"><span class="n">02</span><h3>Cronograma pelo seu tempo</h3><p>Semana a semana, do jeito que cabe na sua rotina: 2, 4 ou 6 horas por dia. Mudou a rotina, a gente ajusta.</p></div>
-      <div class="it star"><span class="n">03</span><h3>Encontro 1 a 1 todo mês</h3><p>Videochamada individual com a expert para revisar o que funcionou, o que travou e o próximo passo.</p></div>
-      <div class="it star"><span class="n">04</span><h3>WhatsApp individual</h3><p>Acompanhamento direto até o dia da prova, com resposta em até 1 dia útil. Dúvida não fica acumulando.</p></div>
-      <div class="it star"><span class="n">05</span><h3>Análise de cada simulado</h3><p>Onde você errou, por que errou e o que estudar em seguida. Seu cronograma muda a partir do seu resultado.</p></div>
-      <div class="it star"><span class="n">06</span><h3>Estratégia de prova e de etapas</h3><p>Como resolver a prova, TAF, documentação e prova de títulos: os erros que elas cometeram, pra você não cometer.</p></div>
-    </div>
-    <div class="plus">
-      <b>E mais, junto com a Turma Athena:</b>
-      <ul>
-        <li>Encontros ao vivo em grupo com a Stella e a Dâmaris, gravados</li>
-        <li>Grupo dos alunos no WhatsApp</li>
-                <li>Simulados</li>
-        <li>Plano atualizado quando o edital sair</li>
-        <li>Acesso até a sua prova</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- CONCURSOS -->
-<section class="alt">
+<section class="alt" id="concursos">
   <div class="wrap center">
     <p class="eyebrow">PARA QUAL CONCURSO</p>
     <h2>Polícia em Minas, <em>do jeito que elas passaram</em>.</h2>
-    <p class="lead">O acompanhamento é individual, então o plano é feito para o seu concurso e para o seu cargo.</p>
-    <div class="cons">
-      <div class="con"><b>PCMG</b><span>Escrivão e Investigador</span></div>
-      <div class="con"><b>PMMG</b><span>Soldado</span></div>
-      <div class="con"><b>CFO</b><span>Oficial da PMMG</span></div>
-      <div class="con"><b>Polícia Penal</b><span>Minas Gerais</span></div>
+    <p class="lead">Escolha o seu concurso para ver os planos: Turma Mensal, Turma até a prova e Individual.</p>
+    <div class="cards" style="text-align:left">
+      <a class="card" href="../pcmg/">
+        <div class="capa"><img src="../assets/emblema.png" alt=""><b>PCMG</b><span>MENTORIA ATHENA</span></div>
+        <div class="corpo">
+          <p>Polícia Civil de Minas Gerais · Escrivão e Investigador. Cronograma da semana, material de todas as matérias e encontros com as mentoras.</p>
+          <div class="apartir">a partir de <b>R$ 197</b> por mês</div>
+          <span class="ver">Ver planos PCMG →</span>
+        </div>
+      </a>
+      <a class="card" href="../pmmg/">
+        <div class="capa"><img src="../assets/emblema.png" alt=""><b>PMMG</b><span>MENTORIA ATHENA</span></div>
+        <div class="corpo">
+          <p>Polícia Militar de Minas Gerais · Soldado (CFSd). Cronograma da semana, material de todas as matérias e encontros com as mentoras.</p>
+          <div class="apartir">a partir de <b>R$ 152</b> por mês</div>
+          <span class="ver">Ver planos PMMG →</span>
+        </div>
+      </a>
+      <a class="card" href="../cfo-pmmg/">
+        <div class="capa"><img src="../assets/emblema.png" alt=""><b>CFO PMMG</b><span>MENTORIA ATHENA</span></div>
+        <div class="corpo">
+          <p>Curso de Formação de Oficiais da PMMG · Oficial da PMMG. Cronograma da semana, material de todas as matérias e encontros com as mentoras.</p>
+          <div class="apartir">a partir de <b>R$ 197</b> por mês</div>
+          <span class="ver">Ver planos CFO PMMG →</span>
+        </div>
+      </a>
     </div>
-  </div>
-</section>
-
-<!-- MÉTODO -->
-<section>
-  <div class="wrap">
-    <p class="eyebrow">O MÉTODO</p>
-    <h2>Nada de fórmula mágica. <em>O que elas fizeram pra passar</em>, adaptado a você.</h2>
-    <div class="steps">
-      <div class="st"><h3>Organizar antes de correr</h3><p>Edital anterior, material reunido, tempo até a prova e tópicos divididos pelos dias. A base de tudo.</p></div>
-      <div class="st"><h3>Uma matéria por vez</h3><p>Começar pelas mais chatas enquanto ainda tem disposição. No máximo uma ou duas por dia, revisando na semana seguinte.</p></div>
-      <div class="st"><h3>Estudo ativo</h3><p>Marcar e anotar no próprio material, sempre o mesmo, pra memória visual trabalhar a seu favor na prova.</p></div>
-      <div class="st"><h3>Questões na hora certa</h3><p>Questão quando você já domina o tópico, não antes. Assim cada questão ensina em vez de desanimar.</p></div>
-      <div class="st"><h3>Reta final afiada</h3><p>Lei seca e jurisprudência recente no último mês, pra chegarem frescas no dia da prova.</p></div>
-      <div class="st"><h3>Prova com estratégia</h3><p>Primeira volta nas certezas, segunda nas dúvidas, com a cabeça fresca. Gastar energia só com o que vale ponto.</p></div>
-    </div>
-    <blockquote>“Concurso hoje você tem que saber as notas de rodapé.”<cite>Stella, escrivã da PCMG</cite></blockquote>
-  </div>
-</section>
-
-
-<!-- COMO FUNCIONA -->
-<section>
-  <div class="wrap">
-    <p class="eyebrow">COMO ENTRAR</p>
-    <h2>Entrar é simples. <em>Comece pelo formulário.</em></h2>
-    <p class="lead">Você preenche o formulário de interesse, a gente te chama no WhatsApp, tira todas as suas dúvidas e te explica como a mentoria funciona pro seu concurso.</p>
-    <div class="flow">
-      <div class="fl"><small>PASSO 1</small><h3>Formulário de interesse</h3><p>Leva uns 3 minutos: concurso, tempo e onde você está.</p></div>
-      <div class="fl"><small>PASSO 2</small><h3>WhatsApp</h3><p>A gente te chama em até 24 horas.</p></div>
-      <div class="fl"><small>PASSO 3</small><h3>Conversa</h3><p>Tiramos suas dúvidas e te passamos valores e formato da mentoria.</p></div>
-      <div class="fl"><small>PASSO 4</small><h3>Seu plano</h3><p>Se fizer sentido, você entra e o acompanhamento começa.</p></div>
-    </div>
-    <div style="margin-top:30px"><a class="cta" href="https://form.respondi.app/ZX4F8FmA" target="_blank" rel="noopener" data-utm data-lead="mentoria-meio">Tenho interesse na mentoria →</a></div>
-  </div>
-</section>
-
-<!-- PARA QUEM -->
-<section class="alt">
-  <div class="wrap">
-    <p class="eyebrow">É PRA VOCÊ?</p>
-    <h2>Seja honesto com você mesmo.</h2>
-    <div class="fit">
-      <div class="yes"><h3>É pra você se…</h3><ul>
-        <li>Você quer passar em um concurso policial de Minas</li>
-        <li>Você tem pouco tempo e precisa que cada hora renda</li>
-        <li>Você quer alguém que já passou olhando o seu plano</li>
-        <li>Você está disposto a seguir um cronograma de verdade</li>
-      </ul></div>
-      <div class="no"><h3>Não é pra você se…</h3><ul>
-        <li>Você procura promessa de aprovação garantida</li>
-        <li>Você quer só mais um curso pra assistir</li>
-        <li>Você não está disposto a estudar toda semana</li>
-        <li>Você quer “passar sem estudar”</li>
-      </ul></div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section>
-  <div class="wrap">
-    <p class="eyebrow center">DÚVIDAS</p>
-    <h2 class="center" style="margin:0 auto">Perguntas frequentes</h2>
-    <div class="faq">
-      <details><summary>Eu trabalho. Consigo acompanhar?</summary><p>Sim. O cronograma é montado pelo tempo que você tem, seja 2, 4 ou 6 horas por dia. A Dâmaris passou na PCMG estudando e trabalhando.</p></details>
-      <details><summary>Estou começando do zero. Serve pra mim?</summary><p>Serve. No encontro diagnóstico a gente vê onde você está e monta o plano a partir daí, sem pular etapas.</p></details>
-      <details><summary>O edital ainda não saiu. Vale começar agora?</summary><p>É o melhor momento. Quem começa antes do edital chega na prova com a teoria pronta e usa a reta final pra revisar e fazer questões. Quando o edital sair, o seu plano é atualizado.</p></details>
-      <details><summary>Vocês garantem a aprovação?</summary><p>Ninguém sério garante aprovação. O que a gente garante é um plano feito pra você, acompanhamento de perto até a prova e a experiência de quem já passou.</p></details>
-      <details><summary>Quanto custa?</summary><p>O valor depende do seu concurso e do tempo até a prova. Preencha o formulário de interesse e a gente te passa tudo no WhatsApp.</p></details>
-      <details><summary>Quem vai me acompanhar, a Stella ou a Dâmaris?</summary><p>Uma das duas, de acordo com o seu concurso e a agenda delas. A gente te conta na conversa pelo WhatsApp.</p></details>
-      <details><summary>Quantas vagas tem?</summary><p>Poucas. Cada mentora acompanha um número pequeno de alunos por vez, pra conseguir dar atenção de verdade. Quando lota, abre lista de espera.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- FINAL -->
-<section class="final">
-  <div class="wrap">
-    <img class="em" src="../assets/emblema.png" alt="">
-    <h2 style="margin:0 auto">A sua farda começa com <em>um plano</em>.</h2>
-    <p class="lead" style="margin-left:auto;margin-right:auto">Preencha o formulário de interesse agora. Em até 24 horas a gente te chama no WhatsApp.</p>
-    <div style="margin-top:28px"><a class="cta" href="https://form.respondi.app/ZX4F8FmA" target="_blank" rel="noopener" data-utm data-lead="mentoria-final">Tenho interesse na mentoria →</a></div>
-    <span class="vagas">Vagas limitadas</span>
+    <div class="selos"><span>Pix ou cartão em até 12x</span><span>7 dias de garantia</span><span>Pagamento seguro pela Cakto</span></div>
   </div>
 </section>
 
@@ -402,12 +81,13 @@ footer a{color:var(--muted)}
   <div class="wrap">
     <a href="https://www.instagram.com/missaoathena/" target="_blank" rel="noopener">Instagram</a> ·
     <a href="https://www.youtube.com/@missaoathena" target="_blank" rel="noopener">YouTube</a> ·
+    <a href="../mentoria/">Todas as mentorias</a> ·
     <a href="../">Links</a>
     <p>© 2026 Missão Athena · Conteúdo independente, sem vínculo com a Polícia Civil, a Polícia Militar ou a Polícia Penal de Minas Gerais. Não garantimos aprovação.</p>
   </div>
 </footer>
 
-<div class="mbar"><a class="cta" href="https://form.respondi.app/ZX4F8FmA" target="_blank" rel="noopener" data-utm data-lead="mentoria-barra">Tenho interesse na mentoria →</a></div>
+<div class="mbar"><a class="cta" href="#concursos">Escolher o meu concurso →</a></div>
 
 </body>
 </html>
